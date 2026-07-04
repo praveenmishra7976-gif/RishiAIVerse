@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#2563eb">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Scientific Calculator | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+
+.container{
+max-width:400px;
+margin:50px auto;
+padding:20px;
+}
+
+#display{
+width:100%;
+padding:20px;
+font-size:28px;
+text-align:right;
+border:2px solid #2563eb;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:10px;
+}
+
+button{
+padding:20px;
+font-size:20px;
+border:none;
+border-radius:10px;
+background:#2563eb;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>Rishi AIverse Tools</h1>
+<p>100% Free Online Tools</p>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<input type="text" id="display" readonly>
+
+<div class="grid">
+
+<button onclick="add('7')">7</button>
+<button onclick="add('8')">8</button>
+<button onclick="add('9')">9</button>
+<button onclick="add('/')">÷</button>
+
+<button onclick="add('4')">4</button>
+<button onclick="add('5')">5</button>
+<button onclick="add('6')">6</button>
+<button onclick="add('*')">×</button>
+
+<button onclick="add('1')">1</button>
+<button onclick="add('2')">2</button>
+<button onclick="add('3')">3</button>
+<button onclick="add('-')">−</button>
+
+<button onclick="add('0')">0</button>
+<button onclick="add('.')">.</button>
+<button onclick="calculate()">=</button>
+<button onclick="add('+')">+</button>
+
+<button onclick="square()">x²</button>
+<button onclick="sqrt()">√</button>
+<button onclick="clearDisplay()">C</button>
+<button onclick="backspace()">⌫</button>
+
+</div>
+
+</div>
+
+<script>
+
+function add(val){
+document.getElementById("display").value+=val;
+}
+
+function calculate(){
+try{
+document.getElementById("display").value=
+eval(document.getElementById("display").value);
+}catch{
+alert("Invalid Expression");
+}
+}
+
+function clearDisplay(){
+document.getElementById("display").value="";
+}
+
+function backspace(){
+let d=document.getElementById("display");
+d.value=d.value.slice(0,-1);
+}
+
+function square(){
+let d=document.getElementById("display");
+d.value=Math.pow(Number(d.value),2);
+}
+
+function sqrt(){
+let d=document.getElementById("display");
+d.value=Math.sqrt(Number(d.value));
+}
+
+</script>
+
+</body>
+</html>

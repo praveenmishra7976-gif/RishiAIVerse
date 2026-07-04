@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#2563eb">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JSON Formatter | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+.container{
+max-width:900px;
+margin:40px auto;
+padding:20px;
+}
+
+textarea{
+width:100%;
+height:300px;
+padding:15px;
+font-size:16px;
+border:2px solid #2563eb;
+border-radius:10px;
+resize:vertical;
+}
+
+button{
+margin-top:15px;
+padding:15px 30px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:18px;
+margin-right:10px;
+}
+
+pre{
+margin-top:20px;
+padding:20px;
+background:#f4f4f4;
+border-radius:10px;
+overflow:auto;
+white-space:pre-wrap;
+}
+
+.dark pre{
+background:#374151;
+color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Rishi AIverse Tools</h1>
+
+<p>JSON Formatter</p>
+
+</header>
+
+<div class="container">
+
+<textarea id="jsonInput" placeholder="Paste JSON here..."></textarea>
+
+<br>
+
+<button onclick="formatJSON()">Format JSON</button>
+
+<button onclick="clearJSON()">Clear</button>
+
+<pre id="output"></pre>
+
+</div>
+
+<script>
+
+function formatJSON(){
+
+try{
+
+let obj=JSON.parse(document.getElementById("jsonInput").value);
+
+document.getElementById("output").textContent=
+JSON.stringify(obj,null,4);
+
+}catch{
+
+document.getElementById("output").textContent=
+"❌ Invalid JSON";
+
+}
+
+}
+
+function clearJSON(){
+
+document.getElementById("jsonInput").value="";
+
+document.getElementById("output").textContent="";
+
+}
+
+</script>
+
+</body>
+</html>

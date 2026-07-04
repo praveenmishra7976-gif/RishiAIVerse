@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Age Calculator - Rishi Aiverse Tools</title>
+
+<meta name="description" content="Free online age calculator. Calculate your exact age in years, months, and days.">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+<h1>Rishi Aiverse Tools</h1>
+<p>100% Free Online Tools</p>
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="about">
+
+<h2>Age Calculator</h2>
+
+<p>Select your date of birth.</p>
+
+<input type="date" id="dob">
+
+<br><br>
+
+<button onclick="calculateAge()">Calculate Age</button>
+
+<h2 id="result"></h2>
+
+</section>
+
+<script>
+
+function calculateAge(){
+
+let dob=document.getElementById("dob").value;
+
+if(dob==""){
+alert("Please select your date of birth.");
+return;
+}
+
+let birth=new Date(dob);
+
+let today=new Date();
+
+let age=today.getFullYear()-birth.getFullYear();
+
+let month=today.getMonth()-birth.getMonth();
+
+if(month<0 || (month===0 && today.getDate()<birth.getDate())){
+
+age--;
+
+}
+
+document.getElementById("result").innerHTML="Your Age is <br><br>"+age+" Years";
+
+}
+
+</script>
+
+</body>
+</html>

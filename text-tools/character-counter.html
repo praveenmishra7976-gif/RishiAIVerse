@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Character Counter | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+
+.container{
+max-width:900px;
+margin:50px auto;
+padding:20px;
+}
+
+textarea{
+width:100%;
+height:250px;
+padding:15px;
+font-size:18px;
+border:2px solid #2563eb;
+border-radius:10px;
+outline:none;
+resize:vertical;
+}
+
+.results{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+margin-top:25px;
+}
+
+.box{
+background:white;
+padding:20px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+.box h2{
+color:#2563eb;
+margin-bottom:10px;
+}
+
+.dark .box{
+background:#1f2937;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>Rishi AIverse Tools</h1>
+<p>100% Free Online Tools</p>
+</div>
+
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+<nav id="navMenu">
+
+<a href="../index.html">🏠 Home</a>
+<a href="../categories.html">📂 Categories</a>
+<a href="../about.html">👤 About</a>
+<a href="../contact.html">📞 Contact</a>
+
+<button id="themeBtn" onclick="toggleTheme()">🌙</button>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>🔤 Character Counter</h2>
+
+<p>Count characters, letters, numbers and spaces instantly.</p>
+
+</section>
+
+<div class="container">
+
+<textarea
+id="text"
+placeholder="Type or paste your text here..."
+onkeyup="countCharacters()"></textarea>
+
+<div class="results">
+
+<div class="box">
+<h2 id="characters">0</h2>
+<p>Total Characters</p>
+</div>
+
+<div class="box">
+<h2 id="letters">0</h2>
+<p>Letters</p>
+</div>
+
+<div class="box">
+<h2 id="numbers">0</h2>
+<p>Numbers</p>
+</div>
+
+<div class="box">
+<h2 id="spaces">0</h2>
+<p>Spaces</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2025 Rishi AIverse Tools</p>
+
+</footer>
+
+<script src="../assets/js/script.js"></script>
+
+<script>
+
+function countCharacters(){
+
+let text=document.getElementById("text").value;
+
+document.getElementById("characters").innerHTML=text.length;
+
+document.getElementById("letters").innerHTML=(text.match(/[A-Za-z]/g)||[]).length;
+
+document.getElementById("numbers").innerHTML=(text.match(/[0-9]/g)||[]).length;
+
+document.getElementById("spaces").innerHTML=(text.match(/\s/g)||[]).length;
+
+}
+
+</script>
+
+</body>
+
+</html>

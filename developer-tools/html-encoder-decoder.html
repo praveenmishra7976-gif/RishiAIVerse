@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#2563eb">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HTML Encoder / Decoder | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+
+.container{
+max-width:900px;
+margin:50px auto;
+padding:20px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+textarea{
+width:100%;
+height:200px;
+padding:15px;
+font-size:16px;
+border:2px solid #2563eb;
+border-radius:10px;
+resize:vertical;
+margin-bottom:20px;
+}
+
+button{
+padding:15px 25px;
+margin:5px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+}
+
+.dark .card{
+background:#1f2937;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Rishi AIverse Tools</h1>
+
+<p>HTML Encoder / Decoder</p>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>💻 HTML Encoder / Decoder</h2>
+
+<textarea id="input" placeholder="Enter HTML code or text..."></textarea>
+
+<button onclick="encodeHTML()">Encode</button>
+
+<button onclick="decodeHTML()">Decode</button>
+
+<button onclick="copyOutput()">Copy</button>
+
+<button onclick="clearText()">Clear</button>
+
+<textarea id="output" placeholder="Result..." readonly></textarea>
+
+</div>
+
+</div>
+
+<script>
+
+function encodeHTML(){
+
+let text=document.getElementById("input").value;
+
+let encoded=text
+.replace(/&/g,"&amp;")
+.replace(/</g,"&lt;")
+.replace(/>/g,"&gt;")
+.replace(/"/g,"&quot;")
+.replace(/'/g,"&#39;");
+
+document.getElementById("output").value=encoded;
+
+}
+
+function decodeHTML(){
+
+let text=document.getElementById("input").value;
+
+let decoded=text
+.replace(/&lt;/g,"<")
+.replace(/&gt;/g,">")
+.replace(/&quot;/g,'"')
+.replace(/&#39;/g,"'")
+.replace(/&amp;/g,"&");
+
+document.getElementById("output").value=decoded;
+
+}
+
+function copyOutput(){
+
+let output=document.getElementById("output");
+
+output.select();
+
+document.execCommand("copy");
+
+alert("Copied!");
+
+}
+
+function clearText(){
+
+document.getElementById("input").value="";
+
+document.getElementById("output").value="";
+
+}
+
+</script>
+
+</body>
+</html>

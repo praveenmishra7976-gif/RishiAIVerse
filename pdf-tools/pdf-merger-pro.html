@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PDF Merger Pro | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+
+<style>
+
+.container{
+max-width:800px;
+margin:40px auto;
+padding:20px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,.1);
+text-align:center;
+}
+
+input{
+margin:20px 0;
+}
+
+button{
+padding:15px 30px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:18px;
+margin-top:20px;
+}
+
+#status{
+margin-top:20px;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Rishi AIverse Tools</h1>
+
+<p>PDF Merger Pro</p>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>📄 Merge PDF Files</h2>
+
+<input type="file" id="pdfs" multiple accept=".pdf">
+
+<br>
+
+<button onclick="mergePDFs()">
+
+Merge PDFs
+
+</button>
+
+<p id="status"></p>
+
+</div>
+
+</div>
+
+<script>
+
+async function mergePDFs(){
+
+document.getElementById("status").innerHTML="Real PDF merging feature coming in the next update.";
+
+}
+
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Random Number Generator | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+
+.container{
+max-width:700px;
+margin:50px auto;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+input{
+width:100%;
+padding:15px;
+margin:12px 0;
+font-size:18px;
+border:2px solid #2563eb;
+border-radius:10px;
+}
+
+button{
+width:100%;
+padding:15px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+font-size:18px;
+cursor:pointer;
+}
+
+.result{
+margin-top:20px;
+padding:20px;
+background:#eef4ff;
+border-radius:10px;
+font-size:28px;
+text-align:center;
+font-weight:bold;
+}
+
+.dark .card{
+background:#1f2937;
+color:white;
+}
+
+.dark .result{
+background:#374151;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>Rishi AIverse Tools</h1>
+<p>100% Free Online Tools</p>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>🎲 Random Number Generator</h2>
+
+<input type="number" id="min" placeholder="Minimum Number">
+
+<input type="number" id="max" placeholder="Maximum Number">
+
+<button onclick="generateRandom()">
+
+Generate Number
+
+</button>
+
+<div class="result" id="result">
+
+Your random number will appear here.
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function generateRandom(){
+
+let min=parseInt(document.getElementById("min").value);
+
+let max=parseInt(document.getElementById("max").value);
+
+if(isNaN(min)||isNaN(max)||min>max){
+
+document.getElementById("result").innerHTML="Please enter a valid range.";
+
+return;
+
+}
+
+let number=Math.floor(Math.random()*(max-min+1))+min;
+
+document.getElementById("result").innerHTML=number;
+
+}
+
+</script>
+
+</body>
+</html>

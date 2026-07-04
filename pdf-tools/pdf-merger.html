@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PDF Merger | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+
+.container{
+max-width:800px;
+margin:40px auto;
+padding:20px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+text-align:center;
+}
+
+input{
+margin:20px 0;
+}
+
+button{
+padding:15px 30px;
+background:#2563eb;
+color:#fff;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:18px;
+margin-top:15px;
+}
+
+#fileList{
+margin-top:20px;
+text-align:left;
+}
+
+.dark .card{
+background:#1f2937;
+color:#fff;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Rishi AIverse Tools</h1>
+
+<p>PDF Merger</p>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>📄 Merge PDF Files</h2>
+
+<p>Select multiple PDF files.</p>
+
+<input type="file" id="pdfFiles" multiple accept=".pdf">
+
+<div id="fileList"></div>
+
+<button onclick="showFiles()">
+
+Load Files
+
+</button>
+
+<button onclick="alert('PDF merging will be added in the next version.')">
+
+Merge PDFs
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function showFiles(){
+
+let files=document.getElementById("pdfFiles").files;
+
+let output="<h3>Selected Files:</h3>";
+
+for(let i=0;i<files.length;i++){
+
+output+="<p>"+files[i].name+"</p>";
+
+}
+
+document.getElementById("fileList").innerHTML=output;
+
+}
+
+</script>
+
+</body>
+
+</html>

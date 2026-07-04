@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>QR Code Generator | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<style>
+
+.container{
+max-width:700px;
+margin:50px auto;
+padding:20px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+text-align:center;
+}
+
+input{
+width:100%;
+padding:15px;
+font-size:18px;
+border:2px solid #2563eb;
+border-radius:10px;
+margin:20px 0;
+}
+
+button{
+padding:15px 30px;
+background:#2563eb;
+color:#fff;
+border:none;
+border-radius:10px;
+font-size:18px;
+cursor:pointer;
+}
+
+#qrcode{
+margin-top:30px;
+display:flex;
+justify-content:center;
+}
+
+.dark .card{
+background:#1f2937;
+color:#fff;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Rishi AIverse Tools</h1>
+
+<p>QR Code Generator</p>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>📱 QR Code Generator</h2>
+
+<input
+type="text"
+id="text"
+placeholder="Enter text or URL">
+
+<button onclick="generateQR()">
+
+Generate QR Code
+
+</button>
+
+<div id="qrcode"></div>
+
+</div>
+
+</div>
+
+<script>
+
+function generateQR(){
+
+let text=document.getElementById("text").value;
+
+let qr=document.getElementById("qrcode");
+
+qr.innerHTML="";
+
+if(text===""){
+
+alert("Please enter text.");
+
+return;
+
+}
+
+new QRCode(qr,{
+text:text,
+width:220,
+height:220
+});
+
+}
+
+</script>
+
+</body>
+</html>

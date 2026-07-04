@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#2563eb">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Unit Converter | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+
+.container{
+max-width:700px;
+margin:50px auto;
+padding:20px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+input,select{
+width:100%;
+padding:15px;
+margin:12px 0;
+font-size:18px;
+border:2px solid #2563eb;
+border-radius:10px;
+}
+
+button{
+width:100%;
+padding:15px;
+background:#2563eb;
+color:#fff;
+border:none;
+border-radius:10px;
+font-size:18px;
+cursor:pointer;
+}
+
+.result{
+margin-top:20px;
+padding:20px;
+background:#eef4ff;
+border-radius:10px;
+text-align:center;
+font-size:22px;
+font-weight:bold;
+}
+
+.dark .card{
+background:#1f2937;
+color:white;
+}
+
+.dark .result{
+background:#374151;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>Rishi AIverse Tools</h1>
+<p>100% Free Online Tools</p>
+</div>
+
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+<nav id="navMenu">
+
+<a href="../index.html">🏠 Home</a>
+<a href="../categories.html">📂 Categories</a>
+<a href="../about.html">👤 About</a>
+<a href="../contact.html">📞 Contact</a>
+
+<button id="themeBtn" onclick="toggleTheme()">🌙</button>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>📏 Unit Converter</h2>
+
+<p>Convert common length units instantly.</p>
+
+</section>
+
+<div class="container">
+
+<div class="card">
+
+<input type="number" id="value" placeholder="Enter Value">
+
+<select id="conversion">
+
+<option value="1000">Kilometers → Meters</option>
+<option value="0.001">Meters → Kilometers</option>
+<option value="100">Meters → Centimeters</option>
+<option value="0.01">Centimeters → Meters</option>
+<option value="12">Feet → Inches</option>
+<option value="0.083333">Inches → Feet</option>
+
+</select>
+
+<button onclick="convertUnit()">
+
+Convert
+
+</button>
+
+<div class="result" id="result">
+
+Converted value will appear here.
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2025 Rishi AIverse Tools</p>
+
+</footer>
+
+<script src="../assets/js/script.js"></script>
+
+<script>
+
+function convertUnit(){
+
+let value=parseFloat(document.getElementById("value").value);
+
+let rate=parseFloat(document.getElementById("conversion").value);
+
+if(isNaN(value)){
+
+document.getElementById("result").innerHTML="Please enter a valid value.";
+
+return;
+
+}
+
+let answer=value*rate;
+
+document.getElementById("result").innerHTML=
+
+"Converted Value<br><br>"+answer;
+
+}
+
+</script>
+
+</body>
+</html>

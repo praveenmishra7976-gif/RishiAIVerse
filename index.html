@@ -1,0 +1,671 @@
+<header>
+    
+    <meta name="description" content="Free online PDF Tools, AI Tools, Formula Hub, Calculator Tools, Study Hub and Developer Tools.">
+
+<meta name="keywords" content="PDF Tools, AI Tools, Calculator, Formula, Dictionary, Translator, Study Hub">
+
+<meta name="robots" content="index, follow">
+
+<meta name="author" content="Rishi AIverse Tools">
+
+    <div class="logo">
+        <h1>Rishi Aiverse Tools</h1>
+        
+        <p>100% Free Online Tools</p>
+        <link rel="icon" href="favicon.ico">
+    </div>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <nav id="navMenu">
+
+        <a href="index.html">🏠 Home</a>
+        <a href="categories.html">📂 Categories</a>
+        <a href="about.html">👤 About Us</a>
+        <a href="contact.html">📞 Contact</a>
+        <a href="privacy.html">🔒 Privacy Policy</a>
+        <a href="terms.html">📜 Terms & Conditions</a>
+
+        <button id="themeBtn" onclick="toggleTheme()">🌙</button>
+
+    </nav>
+<meta name="description" content="Rishi AIverse Tools offers 100% free online tools including calculators, generators, PDF tools, image tools, text tools and more.">
+
+<meta name="keywords" content="Free Tools, Online Tools, Calculator, PDF Tools, QR Generator, Password Generator">
+
+<meta name="author" content="Rishi AIverse Tools">
+
+<meta name="robots" content="index, follow">
+</header>
+
+<main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Welcome to Rishi Aiverse Tools</h2>
+
+        <p>
+            Discover fast, free and easy-to-use online tools for everyday tasks.
+            From PDF editing and image conversion to text utilities, calculators,
+            converters and developer tools—everything you need is available in one place.
+        </p>
+
+        <a href="categories.html" class="btn">Explore All Tools</a>
+    </section>
+    
+    <div class="search-container">
+
+<input
+type="text"
+id="siteSearch"
+placeholder="🔍 Search tools or formulas..."
+onkeyup="searchSite()">
+
+<div id="searchResults"></div>
+
+</div>body
+<section class="search-section">
+
+<h2>🔍 Find Your Tool</h2>
+
+<input
+type="text"
+id="searchBox"
+placeholder="Search tools..."
+onkeyup="searchTools()">
+
+</section>
+    <!-- Categories -->
+    <section class="categories">
+
+        <h2>Popular Categories</h2>
+
+        <div class="card">
+            🧮
+            <h3>Calculators</h3>
+            <p>Simple, scientific, BMI, age, GST and many more.</p>
+        </div>
+
+        <div class="card">
+            📝
+            <h3>Text Tools</h3>
+            <p>Word counter, case converter, remove duplicate lines and more.</p>
+        </div>
+
+        <div class="card">
+            🖼️
+            <h3>Image Tools</h3>
+            <p>Resize, compress, crop, convert and edit images online.</p>
+        </div>
+
+        <div class="card">
+            📄
+            <h3>PDF Tools</h3>
+            <p>Merge, split, compress and convert PDF files instantly.</p>
+        </div>
+
+        <div class="card">
+            🎨
+            <h3>Color Tools</h3>
+            <p>HEX, RGB, HSL converters and beautiful color palettes.</p>
+        </div>
+
+        <div class="card">
+            💻
+            <h3>Developer Tools</h3>
+            <p>JSON formatter, Ba"se64 encoder, URL encoder and more.</p>
+        </div>
+
+    </section>
+
+    <!-- Why Choose Us -->
+
+<section class="why-us">
+
+<h2>🌟 Why Choose Rishi AIverse Tools?</h2>
+
+<div class="tool-grid">
+
+<div class="tool-card fade tool-item">
+<h3>⚡ Fast</h3>
+<p>All tools work instantly without waiting.</p>
+</div>
+
+<div class="tool-card fade tool-item">
+<h3>🔒 Secure</h3>
+<p>Your data stays on your device whenever possible.</p>
+</div>
+
+<div class="tool-card fade tool-item">
+<h3>💯 Completely Free</h3>
+<p>No signup, no subscription, and no hidden charges.</p>
+</div>
+
+<div class="tool-card fade tool-item">
+<h3>📱 Mobile Friendly</h3>
+<p>Works perfectly on Android, iPhone, tablets and desktop.</p>
+</div>
+
+<div class="tool-card fade tool-item">
+<h3>🚀 Fast Loading</h3>
+<p>Optimized for speed and a smooth experience.</p>
+</div>
+
+<div class="tool-card fade tool-item">
+<h3>🛠 Regular Updates</h3>
+<p>New tools and improvements are added regularly.</p>
+</div>
+
+</div>
+
+</section>
+<section class="featured">
+    
+
+<h2>🔥 Featured Tools</h2>
+
+<div class="tool-grid">
+
+<div class="tool-card fade tool-item">
+
+<h3>🎂 Age Calculator</h3>
+
+<p>Calculate your exact age instantly.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+<button onclick="location.href='calculators/age-calculator.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>📝 Word Counter</h3>
+
+<p>Count words, characters, sentences and paragraphs.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='text-tools/word-counter.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>🔤 Character Counter</h3>
+
+<p>Count characters, letters, numbers and spaces.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='text-tools/character-counter.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>💰 GST Calculator</h3>
+
+<p>Calculate GST and total amount instantly.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+<button onclick="location.href='calculators/gst-calculator.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>🏦 EMI Calculator</h3>
+
+<p>Calculate monthly EMI, total interest and total payment.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='calculators/emi-calculator.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>📊 Percentage Calculator</h3>
+
+<p>Calculate percentages quickly and accurately.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='calculators/percentage-calculator.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>🏷️ Discount Calculator</h3>
+
+<p>Calculate discount amount and final price.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='calculators/discount-calculator.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>💱 Currency Converter</h3>
+
+<p>Convert currencies with a simple calculator.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='calculators/currency-converter.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>📏 Unit Converter</h3>
+
+<p>Convert length units quickly and easily.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='calculators/unit-converter.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>🧮 Scientific Calculator</h3>
+
+<p>Perform advanced mathematical calculations.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='calculators/scientific-calculator.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>📅 Date Calculator</h3>
+
+<p>Calculate the number of days between two dates.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='calculators/date-calculator.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>⏰ Time Calculator</h3>
+
+<p>Calculate the difference between two times.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='calculators/time-calculator.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>🎲 Random Number Generator</h3>
+
+<p>Generate random numbers between any range.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='generators/random-number-generator.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>🎨 Color Picker</h3>
+
+<p>Pick a color and copy its HEX code.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='generators/color-picker.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>🖼️ Image Compressor</h3>
+
+<p>Upload and compress images easily.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='image-tools/image-compressor.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>🖼️ Image Compressor</h3>
+
+<p>Upload and compress images easily.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='image-tools/image-compressor.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>🖼 Image Resizer</h3>
+
+<p>Resize images to any dimensions.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='image-tools/image-resizer.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>📄 JPG to PDF</h3>
+
+<p>Convert JPG images into PDF files.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='pdf-tools/jpg-to-pdf.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>🧾 JSON Formatter</h3>
+
+<p>Format and validate JSON instantly.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='developer-tools/json-formatter.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>🔐 Base64 Encoder & Decoder</h3>
+
+<p>Encode and decode Base64 text instantly.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='developer-tools/base64-tool.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>📄 PDF Merger</h3>
+
+<p>Merge multiple PDF files into one.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='pdf-tools/pdf-merger.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>📄 PDF to JPG</h3>
+
+<p>Convert PDF pages into JPG images.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='pdf-tools/pdf-to-jpg.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade tool-item">
+
+<h3>🔐 Password Generator</h3>
+
+<p>Create secure passwords.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='generators/password-generator.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade">
+
+<h3>📄 PDF Merger Pro</h3>
+
+<p>Merge multiple PDF files into one PDF.</p>
+<button class="favorite-btn" onclick="toggleFavorite(this)">
+🤍
+</button>
+
+<button onclick="location.href='pdf-tools/pdf-merger-pro.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade">
+
+<h3>📄 Word to PDF</h3>
+
+<p>Convert Word documents to PDF.</p>
+
+<button onclick="location.href='pdf-tools/word-to-pdf.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade">
+
+<h3>📄 PDF to Word</h3>
+
+<p>Convert PDF documents into editable Word files.</p>
+
+<button onclick="location.href='pdf-tools/pdf-to-word.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade">
+
+<h3>📄 PDF Compress</h3>
+
+<p>Reduce PDF file size while maintaining quality.</p>
+
+<button onclick="location.href='pdf-tools/pdf-compress.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade">
+
+<h3>🖼️ Image to PDF</h3>
+
+<p>Convert JPG and PNG images into PDF files.</p>
+
+<button onclick="location.href='pdf-tools/image-to-pdf.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade">
+
+<h3>📝 Remove Extra Spaces</h3>
+
+<p>Remove unnecessary spaces from text instantly.</p>
+
+<button onclick="location.href='text-tools/remove-extra-spaces.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade">
+
+<h3>🌐 URL Encoder / Decoder</h3>
+
+<p>Encode and decode URLs instantly.</p>
+
+<button onclick="location.href='developer-tools/url-encoder-decoder.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade">
+
+<h3>💻 HTML Encoder / Decoder</h3>
+
+<p>Encode and decode HTML entities instantly.</p>
+
+<button onclick="location.href='developer-tools/html-encoder-decoder.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade">
+
+<h3>🎨 CSS Minifier</h3>
+
+<p>Minify CSS code to reduce file size.</p>
+
+<button onclick="location.href='developer-tools/css-minifier.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade">
+
+<h3>⚡ JavaScript Minifier</h3>
+
+<p>Minify JavaScript code to reduce file size.</p>
+
+<button onclick="location.href='developer-tools/javascript-minifier.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade">
+
+<h3>📊 Barcode Generator</h3>
+
+<p>Create CODE128 barcodes instantly.</p>
+
+<button onclick="location.href='generators/barcode-generator.html'">
+Open Tool
+</button>
+
+</div>
+<div class="tool-card fade">
+    
+<h3></h3>🧮 BMI Calculator</h3>
+
+<p>Check your Body Mass Index.</p>
+
+<button onclick="location.href='calculators/bmi-calculator.html'">
+Open Tool
+</button>
+
+</div>
+
+<div class="tool-card fade tool-item">
+
+<h3>📱 QR Generator</h3>
+
+<p>Create QR Codes instantly.</p>
+
+<button onclick="location.href='generators/qr-code-generator.html'">
+Open Tool
+</button>
+
+</div>
+
+</div>
+
+</section>
+    </section>
+
+</main>
+
+<footer>
+    <div class="social-links">
+
+<h3>Follow Rishi AIverse</h3>
+
+<a href="https://youtube.com/@rishirajaiverse?si=3YiSZ46bx5n27Pxk" target="_blank">▶️ YouTube</a>
+
+<a href="https://www.facebook.com/share/1BsyrY8JcC/" target="_blank">📘 Facebook</a>
+
+<a href="https://x.com/RishiAIVerse" target="_blank">✖️ X</a>
+
+</div>
+
+    <p><strong>Rishi Aiverse Tools</strong></p>
+
+    <p>Making online tools simple, fast and free for everyone.</p>
+
+    <p>© 2025 Rishi Aiverse Tools. All Rights Reserved.</p>
+
+</footer>
+<script src="assets/js/site-search.js"></script>
+<script>
+if("serviceWorker" in navigator){
+navigator.serviceWorker.register("/service-worker.js");
+}
+</script>
+</body>
+</html>

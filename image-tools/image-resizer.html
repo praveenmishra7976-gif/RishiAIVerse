@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Image Resizer | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+
+.container{
+max-width:800px;
+margin:50px auto;
+padding:20px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+text-align:center;
+}
+
+input{
+padding:12px;
+margin:10px;
+font-size:16px;
+}
+
+canvas{
+max-width:100%;
+margin-top:20px;
+border:1px solid #ddd;
+}
+
+button{
+padding:12px 25px;
+background:#2563eb;
+color:#fff;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+.dark .card{
+background:#1f2937;
+color:#fff;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<h1>Rishi AIverse Tools</h1>
+<p>100% Free Online Tools</p>
+</div>
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>🖼 Image Resizer</h2>
+
+<input type="file" id="upload" accept="image/*"><br>
+
+<input type="number" id="width" placeholder="Width (px)">
+
+<input type="number" id="height" placeholder="Height (px)"><br>
+
+<button onclick="resizeImage()">Resize Image</button>
+
+<br><br>
+
+<canvas id="canvas"></canvas>
+
+<br><br>
+
+<a id="download" style="display:none;">
+<button>Download Image</button>
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+function resizeImage(){
+
+const file=document.getElementById("upload").files[0];
+
+if(!file){
+alert("Please choose an image.");
+return;
+}
+
+const width=parseInt(document.getElementById("width").value);
+
+const height=parseInt(document.getElementById("height").value);
+
+if(!width||!height){
+alert("Enter width and height.");
+return;
+}
+
+const reader=new FileReader();
+
+reader.onload=function(e){
+
+const img=new Image();
+
+img.onload=function(){
+
+const canvas=document.getElementById("canvas");
+
+canvas.width=width;
+
+canvas.height=height;
+
+const ctx=canvas.getContext("2d");
+
+ctx.drawImage(img,0,0,width,height);
+
+const link=document.getElementById("download");
+
+link.href=canvas.toDataURL("image/png");
+
+link.download="resized-image.png";
+
+link.style.display="inline-block";
+
+};
+
+img.src=e.target.result;
+
+};
+
+reader.readAsDataURL(file);
+
+}
+
+</script>
+
+</body>
+</html>

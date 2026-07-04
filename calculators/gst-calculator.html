@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#2563eb">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GST Calculator | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+
+.container{
+max-width:700px;
+margin:50px auto;
+padding:20px;
+text-align:center;
+}
+
+input,select{
+width:100%;
+padding:15px;
+margin:15px 0;
+font-size:18px;
+border:2px solid #2563eb;
+border-radius:10px;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+.result{
+margin-top:30px;
+padding:20px;
+background:white;
+border-radius:10px;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+font-size:20px;
+}
+
+.dark .result{
+background:#1f2937;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>Rishi AIverse Tools</h1>
+<p>100% Free Online Tools</p>
+</div>
+
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+<nav id="navMenu">
+
+<a href="../index.html">🏠 Home</a>
+<a href="../categories.html">📂 Categories</a>
+<a href="../about.html">👤 About</a>
+<a href="../contact.html">📞 Contact</a>
+
+<button id="themeBtn" onclick="toggleTheme()">🌙</button>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>💰 GST Calculator</h2>
+
+<p>Calculate GST amount instantly.</p>
+
+</section>
+
+<div class="container">
+
+<input type="number" id="amount" placeholder="Enter Amount">
+
+<select id="gst">
+
+<option value="5">5%</option>
+
+<option value="12">12%</option>
+
+<option value="18">18%</option>
+
+<option value="28">28%</option>
+
+</select>
+
+<button onclick="calculateGST()">
+
+Calculate GST
+
+</button>
+
+<div class="result" id="result">
+
+Enter an amount to calculate GST.
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2025 Rishi AIverse Tools</p>
+
+</footer>
+
+<script src="../assets/js/script.js"></script>
+
+<script>
+
+function calculateGST(){
+
+let amount=parseFloat(document.getElementById("amount").value);
+
+let gst=parseFloat(document.getElementById("gst").value);
+
+if(isNaN(amount)||amount<=0){
+
+document.getElementById("result").innerHTML="Please enter a valid amount.";
+
+return;
+
+}
+
+let gstAmount=(amount*gst)/100;
+
+let total=amount+gstAmount;
+
+document.getElementById("result").innerHTML=
+
+"<b>GST Amount:</b> ₹"+gstAmount.toFixed(2)+
+"<br><br><b>Total Amount:</b> ₹"+total.toFixed(2);
+
+}
+
+</script>
+
+</body>
+
+</html>

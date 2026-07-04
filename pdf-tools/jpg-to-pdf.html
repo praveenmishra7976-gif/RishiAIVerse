@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JPG to PDF | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+
+.container{
+max-width:800px;
+margin:50px auto;
+padding:20px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+text-align:center;
+}
+
+input{
+margin:20px 0;
+}
+
+img{
+max-width:100%;
+max-height:300px;
+margin-top:20px;
+border-radius:10px;
+}
+
+button{
+padding:15px 30px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:18px;
+margin-top:20px;
+}
+
+.dark .card{
+background:#1f2937;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>Rishi AIverse Tools</h1>
+<p>100% Free Online Tools</p>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>📄 JPG to PDF</h2>
+
+<p>Upload an image to preview it. (PDF export will be added in the next version.)</p>
+
+<input type="file" id="imageInput" accept="image/*">
+
+<br>
+
+<img id="preview" style="display:none;">
+
+<br>
+
+<button onclick="alert('PDF conversion feature coming soon!')">
+
+Convert to PDF
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+document.getElementById("imageInput").addEventListener("change",function(){
+
+const file=this.files[0];
+
+if(file){
+
+const reader=new FileReader();
+
+reader.onload=function(e){
+
+const img=document.getElementById("preview");
+
+img.src=e.target.result;
+
+img.style.display="block";
+
+};
+
+reader.readAsDataURL(file);
+
+}
+
+});
+
+</script>
+
+</body>
+</html>

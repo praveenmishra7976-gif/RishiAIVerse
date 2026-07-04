@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#2563eb">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Percentage Calculator | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+
+.container{
+max-width:750px;
+margin:50px auto;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+input{
+width:100%;
+padding:15px;
+margin:10px 0;
+font-size:18px;
+border:2px solid #2563eb;
+border-radius:10px;
+outline:none;
+}
+
+button{
+width:100%;
+padding:15px;
+margin-top:15px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+font-size:18px;
+cursor:pointer;
+}
+
+.result{
+margin-top:20px;
+padding:20px;
+background:#eef4ff;
+border-radius:10px;
+font-size:22px;
+text-align:center;
+font-weight:bold;
+}
+
+.dark .card{
+background:#1f2937;
+}
+
+.dark .result{
+background:#374151;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>Rishi AIverse Tools</h1>
+<p>100% Free Online Tools</p>
+</div>
+
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+<nav id="navMenu">
+
+<a href="../index.html">🏠 Home</a>
+<a href="../categories.html">📂 Categories</a>
+<a href="../about.html">👤 About</a>
+<a href="../contact.html">📞 Contact</a>
+
+<button id="themeBtn" onclick="toggleTheme()">🌙</button>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>📊 Percentage Calculator</h2>
+
+<p>Find what percentage one number is of another.</p>
+
+</section>
+
+<div class="container">
+
+<div class="card">
+
+<input
+type="number"
+id="percent"
+placeholder="Enter Percentage">
+
+<input
+type="number"
+id="number"
+placeholder="Enter Number">
+
+<button onclick="calculatePercentage()">
+
+Calculate
+
+</button>
+
+<div class="result" id="result">
+
+Your result will appear here.
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2025 Rishi AIverse Tools</p>
+
+</footer>
+
+<script src="../assets/js/script.js"></script>
+
+<script>
+
+function calculatePercentage(){
+
+let p=parseFloat(document.getElementById("percent").value);
+
+let n=parseFloat(document.getElementById("number").value);
+
+if(isNaN(p)||isNaN(n)){
+
+document.getElementById("result").innerHTML="Please enter valid numbers.";
+
+return;
+
+}
+
+let ans=(p/100)*n;
+
+document.getElementById("result").innerHTML=
+
+p+"% of "+n+" = <br><br><b>"+ans.toFixed(2)+"</b>";
+
+}
+
+</script>
+
+</body>
+
+</html>

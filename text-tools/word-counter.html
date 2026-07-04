@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Word Counter | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+.counter-box{
+max-width:900px;
+margin:50px auto;
+padding:20px;
+}
+
+.counter-box textarea{
+width:100%;
+height:250px;
+padding:15px;
+font-size:18px;
+border-radius:10px;
+border:2px solid #2563eb;
+outline:none;
+resize:vertical;
+}
+
+.result-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.result-card{
+background:white;
+padding:20px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+.result-card h2{
+color:#2563eb;
+margin-bottom:10px;
+}
+
+.dark .result-card{
+background:#1f2937;
+color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>Rishi AIverse Tools</h1>
+<p>100% Free Online Tools</p>
+</div>
+
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+<nav id="navMenu">
+
+<a href="../index.html">🏠 Home</a>
+<a href="../categories.html">📂 Categories</a>
+<a href="../about.html">👤 About</a>
+<a href="../contact.html">📞 Contact</a>
+
+<button id="themeBtn" onclick="toggleTheme()">🌙</button>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h2>📝 Word Counter</h2>
+
+<p>Count words, characters, sentences and paragraphs instantly.</p>
+
+</section>
+
+<div class="counter-box">
+
+<textarea
+id="text"
+placeholder="Type or paste your text here..."
+onkeyup="countText()"></textarea>
+
+<div class="result-grid">
+
+<div class="result-card">
+<h2 id="words">0</h2>
+<p>Words</p>
+</div>
+
+<div class="result-card">
+<h2 id="characters">0</h2>
+<p>Characters</p>
+</div>
+
+<div class="result-card">
+<h2 id="sentences">0</h2>
+<p>Sentences</p>
+</div>
+
+<div class="result-card">
+<h2 id="paragraphs">0</h2>
+<p>Paragraphs</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2025 Rishi AIverse Tools</p>
+
+</footer>
+
+<script src="../assets/js/script.js"></script>
+
+<script>
+
+function countText(){
+
+let text=document.getElementById("text").value;
+
+let words=text.trim()==""?0:text.trim().split(/\s+/).length;
+
+let chars=text.length;
+
+let sentences=text.split(/[.!?]+/).filter(Boolean).length;
+
+let paragraphs=text.split(/\n+/).filter(Boolean).length;
+
+document.getElementById("words").innerHTML=words;
+
+document.getElementById("characters").innerHTML=chars;
+
+document.getElementById("sentences").innerHTML=sentences;
+
+document.getElementById("paragraphs").innerHTML=paragraphs;
+
+}
+
+</script>
+
+</body>
+</html>

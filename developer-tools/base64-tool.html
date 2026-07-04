@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#2563eb">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Base64 Encoder & Decoder | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+
+.container{
+max-width:900px;
+margin:40px auto;
+padding:20px;
+}
+
+textarea{
+width:100%;
+height:220px;
+padding:15px;
+font-size:16px;
+border:2px solid #2563eb;
+border-radius:10px;
+resize:vertical;
+margin-bottom:20px;
+}
+
+button{
+padding:15px 25px;
+margin:5px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Rishi AIverse Tools</h1>
+
+<p>Base64 Encoder & Decoder</p>
+
+</header>
+
+<div class="container">
+
+<textarea id="input" placeholder="Enter text here..."></textarea>
+
+<button onclick="encodeText()">Encode</button>
+
+<button onclick="decodeText()">Decode</button>
+
+<button onclick="clearText()">Clear</button>
+
+<textarea id="output" placeholder="Output..." readonly></textarea>
+
+</div>
+
+<script>
+
+function encodeText(){
+
+try{
+
+document.getElementById("output").value=
+btoa(document.getElementById("input").value);
+
+}catch{
+
+alert("Unable to encode.");
+
+}
+
+}
+
+function decodeText(){
+
+try{
+
+document.getElementById("output").value=
+atob(document.getElementById("input").value);
+
+}catch{
+
+alert("Invalid Base64 text.");
+
+}
+
+}
+
+function clearText(){
+
+document.getElementById("input").value="";
+
+document.getElementById("output").value="";
+
+}
+
+</script>
+
+</body>
+</html>

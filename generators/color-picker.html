@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Color Picker | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+
+.container{
+max-width:700px;
+margin:50px auto;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+text-align:center;
+}
+
+input[type=color]{
+width:200px;
+height:100px;
+border:none;
+cursor:pointer;
+}
+
+button{
+margin-top:20px;
+padding:15px 30px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:18px;
+}
+
+.result{
+margin-top:25px;
+padding:20px;
+background:#eef4ff;
+border-radius:10px;
+font-size:20px;
+}
+
+.dark .card{
+background:#1f2937;
+color:white;
+}
+
+.dark .result{
+background:#374151;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>Rishi AIverse Tools</h1>
+<p>100% Free Online Tools</p>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>🎨 Color Picker</h2>
+
+<input type="color" id="color">
+
+<br>
+
+<button onclick="showColor()">
+Show Color Code
+</button>
+
+<div class="result" id="result">
+
+Choose a color.
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function showColor(){
+
+let color=document.getElementById("color").value;
+
+document.getElementById("result").innerHTML=
+
+"Selected Color:<br><br><b>"+color+"</b>";
+
+}
+
+</script>
+
+</body>
+</html>

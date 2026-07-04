@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#2563eb">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Date Calculator | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<style>
+
+.container{
+max-width:700px;
+margin:50px auto;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+input{
+width:100%;
+padding:15px;
+margin:12px 0;
+font-size:18px;
+border:2px solid #2563eb;
+border-radius:10px;
+}
+
+button{
+width:100%;
+padding:15px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+font-size:18px;
+cursor:pointer;
+}
+
+.result{
+margin-top:20px;
+padding:20px;
+background:#eef4ff;
+border-radius:10px;
+font-size:20px;
+text-align:center;
+}
+
+.dark .card{
+background:#1f2937;
+color:white;
+}
+
+.dark .result{
+background:#374151;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>Rishi AIverse Tools</h1>
+<p>100% Free Online Tools</p>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>📅 Date Difference Calculator</h2>
+
+<input type="date" id="date1">
+
+<input type="date" id="date2">
+
+<button onclick="calculateDays()">
+
+Calculate Difference
+
+</button>
+
+<div class="result" id="result">
+
+Select two dates.
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function calculateDays(){
+
+let d1=new Date(document.getElementById("date1").value);
+
+let d2=new Date(document.getElementById("date2").value);
+
+if(isNaN(d1)||isNaN(d2)){
+
+document.getElementById("result").innerHTML="Please select both dates.";
+
+return;
+
+}
+
+let diff=Math.abs(d2-d1);
+
+let days=Math.floor(diff/(1000*60*60*24));
+
+document.getElementById("result").innerHTML=
+
+"<b>"+days+"</b> days difference";
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Barcode Generator | Rishi AIverse Tools</title>
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+
+<style>
+
+.container{
+max-width:700px;
+margin:50px auto;
+padding:20px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+text-align:center;
+}
+
+input{
+width:100%;
+padding:15px;
+font-size:18px;
+border:2px solid #2563eb;
+border-radius:10px;
+margin:20px 0;
+}
+
+button{
+padding:15px 30px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:18px;
+margin:10px;
+}
+
+svg{
+margin-top:25px;
+max-width:100%;
+}
+
+.dark .card{
+background:#1f2937;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Rishi AIverse Tools</h1>
+
+<p>Barcode Generator</p>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>📊 Barcode Generator</h2>
+
+<input
+type="text"
+id="barcodeText"
+placeholder="Enter text or number">
+
+<button onclick="generateBarcode()">
+
+Generate Barcode
+
+</button>
+
+<br>
+
+<svg id="barcode"></svg>
+
+</div>
+
+</div>
+
+<script>
+
+function generateBarcode(){
+
+let text=document.getElementById("barcodeText").value;
+
+if(text===""){
+
+alert("Please enter text.");
+
+return;
+
+}
+
+JsBarcode("#barcode",text,{
+format:"CODE128",
+lineColor:"#000",
+width:2,
+height:100,
+displayValue:true
+});
+
+}
+
+</script>
+
+</body>
+
+</html>
